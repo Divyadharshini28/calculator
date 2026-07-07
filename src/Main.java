@@ -20,6 +20,8 @@ public class Main {
         System.out.println("Name : " + student.getName());
         System.out.println("Mark : " + student.getMark());
         System.out.println("Grade: " + grade);
+        System.out.println("remark: "+GradeCalculator.getRemark(grade));
+
 
         sc.close();
     }

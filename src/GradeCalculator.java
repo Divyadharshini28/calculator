@@ -13,5 +13,19 @@ public class GradeCalculator {
         else
             return "F";
     }
+    public static String getRemark(String grade) {
 
+        switch (grade) {
+            case "A":
+                return "Outstanding";
+            case "B":
+                return "Very Good";
+            case "C":
+                return "Good";
+            case "D":
+                return "Needs Improvement";
+            default:
+                return "Fail";
+        }
+    }
 }
